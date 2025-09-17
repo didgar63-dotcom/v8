@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #__next { height: 100%; }
+body { @apply bg-slate-50 text-slate-800; }
+.container { max-width: 1024px; margin: 0 auto; padding: 0 1rem; }
+.card { @apply bg-white rounded-lg shadow p-6; }
+.btn { @apply inline-flex items-center gap-2 px-4 py-2 rounded text-sm font-medium; }
+.btn-primary { @apply bg-sky-600 text-white hover:bg-sky-700; }
+.btn-ghost { @apply bg-transparent border border-slate-200; }
